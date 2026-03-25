@@ -1,0 +1,25 @@
+## Visual Studio ignora
+.vs/
+[Bb]in/
+[Oo]bj/
+*.user
+*.userosscache
+*.sln.docstates
+
+## Archivos de usuario y temporales
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+## Archivos de base de datos local (opcional)
+*.mdf
+*.ldf
+
+## Carpetas de paquetes NuGet
+packages/
+*.nuget.props
+*.nuget.targets
+
+## Archivos de log
+*.log
